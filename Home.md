@@ -8,10 +8,12 @@ phpStudy for Linux 支持Apache/Nginx/Tengine/Lighttpd，
 下载版：http://lamp.phpstudy.net/phpstudy.bin
 完整版：http://lamp.phpstudy.net/phpstudy-all.bin
 
-安装：
-`wget -c http://lamp.phpstudy.net/phpstudy.bin`
-`chmod +x phpstudy.bin`   权限设置
-`./phpstudy.bin `　　　　运行安装
+**安装：**
+`wget -c http://lamp.phpstudy.net/phpstudy.bin`   
+
+`chmod +x phpstudy.bin`   权限设置    
+
+`./phpstudy.bin `　　　　运行安装   
 
 安装过程会进行版本选择：我们的环境选择PHP5.3+Apache+MySQL。
 

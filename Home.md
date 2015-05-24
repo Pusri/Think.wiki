@@ -5,7 +5,8 @@ Linux下使用一键PHP环境部署工具部署：
 phpStudy for Linux 支持Apache/Nginx/Tengine/Lighttpd，
 支持php5.2/5.3/5.4/5.5切换
 
-下载版：http://lamp.phpstudy.net/phpstudy.bin
+下载版：http://lamp.phpstudy.net/phpstudy.bin    
+
 完整版：http://lamp.phpstudy.net/phpstudy-all.bin
 
 **安装：**    
